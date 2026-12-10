@@ -1,0 +1,20 @@
+{
+  "name": "httpx2",
+  "package": "httpx2",
+  "version": "1.0.0",
+  "title": "مكتبة httpx2 للغة APL",
+  "description": "مكتبة httpx2 للغة APL. كلمات عربية للغة APL تلف حزمة httpx2.",
+  "entry": "httpx2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "httpx2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "httpx2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-httpx2"
+}
