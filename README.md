@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة httpx2 للغة APL
 
 مكتبة httpx2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `httpx2`.
